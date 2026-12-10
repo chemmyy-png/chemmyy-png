@@ -13,8 +13,8 @@
 <a href="https://tryhackme.com/p/lazychem">
   <img src="https://img.shields.io/badge/TRYHACKME-D9534F?style=for-the-badge" />
 </a>
-  <a href="https://your-portfolio.com">
-    <img src="https://img.shields.io/badge/PORTFOLIO-D9534F?style=for-the-badge" />
+  <a href="https://www.linkedin.com/in/fatin-nur-jannah-binti-syamsul-azhar-247396423/">
+    <img src="https://img.shields.io/badge/LINKEDIN-D9534F?style=for-the-badge" />
   </a>
   <a href="mailto:you@example.com">
     <img src="https://img.shields.io/badge/EMAIL-D9534F?style=for-the-badge" />
