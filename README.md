@@ -16,7 +16,7 @@
   <a href="https://www.linkedin.com/in/fatin-nur-jannah-binti-syamsul-azhar-247396423/">
     <img src="https://img.shields.io/badge/LINKEDIN-D9534F?style=for-the-badge" />
   </a>
-  <a href="mailto:you@example.com">
+  <a href="mailto:fatin.syamsul@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-D9534F?style=for-the-badge" />
   </a>
   <br/>
