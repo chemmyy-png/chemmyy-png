@@ -10,9 +10,9 @@
 
 <p align="center">
   <!-- Row 1: Social Links -->
-  <a href="https://linkedin.com/in/your-profile">
-    <img src="https://tryhackme.com/p/lazychem" />
-  </a>
+<a href="https://tryhackme.com/p/lazychem">
+  <img src="https://img.shields.io/badge/TRYHACKME-D9534F?style=for-the-badge" />
+</a>
   <a href="https://your-portfolio.com">
     <img src="https://img.shields.io/badge/PORTFOLIO-D9534F?style=for-the-badge" />
   </a>
